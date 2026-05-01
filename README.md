@@ -38,6 +38,10 @@ Each extracted item uses this shape:
 - `"$X"` when the source PDF uses a placeholder;
 - `null` when the menu section lists items without individual prices.
 
+## Exractor AI:
+Use LLama for pdf parser, and chatgpt api (with structured outputs) for information extraction
+
+
 ## Assumptions and known gaps
 
 - The prototype is tuned for designed, two-column restaurant menus with uppercase section headers.
