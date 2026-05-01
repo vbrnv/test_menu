@@ -13,7 +13,7 @@ pip install -r requirements.txt
 ## Run
 
 ```bash
-python extractor.py "espn_bet (1).pdf" -o output/menu_items.json
+python extractor.py "input/espn.pdf" -o output/menu_items.json
 ```
 
 The script prints the number of extracted items and writes normalized JSON.
